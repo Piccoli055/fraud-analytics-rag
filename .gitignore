@@ -1,0 +1,21 @@
+# Ambiente
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Segredos
+.env
+
+# Dados (CSV original do PaySim e banco gerado não vão para o Git)
+data/raw/*
+!data/raw/.gitkeep
+data/*.db
+chroma/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
